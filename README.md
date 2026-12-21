@@ -29,9 +29,9 @@ then open http://localhost:1313.
 
 ## First deployment
 
-1. On the `ndoan-icl` account, create a GitHub repository named `ndoan-icl.github.io`. The site will live at https://ndoan-icl.github.io.
-2. Push this folder to the `main` branch.
-3. In the repository, open Settings → Pages and set Source to **GitHub Actions**.
-4. If the address changes, update `baseURL` in `hugo.toml` and `\website` in `cv/Doan_CV.tex`.
+1. Transfer this repository, `ndoan-icl.github.io`, to the `ndoan-icl` account (Settings → General → Transfer ownership), and accept the transfer from the email GitHub sends.
+2. Make the repository public (Settings → General → Danger Zone → Change visibility). On a free account, GitHub Pages needs a public repository.
+3. Open Settings → Pages and set Source to **GitHub Actions**.
+4. Push to `main`, or rerun the latest "Deploy site to GitHub Pages" workflow. The site is then live at https://ndoan-icl.github.io.
 
-For a custom domain, add it under Settings → Pages and point a DNS `CNAME` record to `ndoan-icl.github.io`.
+If the address changes, update `baseURL` in `hugo.toml` and `\website` in `cv/Doan_CV.tex`. For a custom domain, add it under Settings → Pages and point a DNS `CNAME` record to `ndoan-icl.github.io`.
