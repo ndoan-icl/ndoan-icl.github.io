@@ -1,0 +1,17 @@
+{{/* Key publications of one research theme: selected papers first, then the most recent, at most `n`. */}}
+{{ $theme := .Get 0 }}
+{{ $n := .Get 1 | default 5 }}
+{{ $all := where hugo.Data.publications "themes" "intersect" (slice $theme) }}
+{{ $show := slice }}
+{{ $sorted := sort $all "year" "desc" }}
+{{ range $sorted }}
+  {{ if .selected }}{{ $show = $show | append . }}{{ end }}
+{{ end }}
+{{ range $sorted }}
+  {{ if not .selected }}{{ $show = $show | append . }}{{ end }}
+{{ end }}
+<details class="theme-pubs">
+  <summary>Key publications</summary>
+  <ol class="pubs">{{ range first $n $show }}{{ partial "pub.html" (merge . (dict "nobib" true)) }}{{ end }}</ol>
+  <p class="more"><a href="{{ relref .Page "publications" }}?theme={{ $theme }}">All {{ len $all }} publications on this theme →</a></p>
+</details>

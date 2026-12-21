@@ -1,0 +1,17 @@
+courses:
+  - {years: "2026–", place: "Imperial College London", course: "AE50006 Mathematics 2 (vector calculus)", role: "Lecturer"}
+  - {years: "2026–", place: "Imperial College London", course: "Group Design Project", role: "Group supervisor"}
+  - {years: "2023–2025", place: "Delft University of Technology", course: "AE4185 Fluid Flow Data Processing and Visualization", role: "Module leader and lecturer"}
+  - {years: "2022–2024", place: "Delft University of Technology", course: "AE2224-I Test, Analysis and Simulation", role: "Module leader"}
+  - {years: "2021–2025", place: "Delft University of Technology", course: "CFD4 Uncertainty Quantification", role: "Lecturer"}
+  - {years: "2022–2025", place: "Delft University of Technology", course: "TI3165TU Capstone Applied AI Project; AE3200 Design Synthesis", role: "Group supervisor"}
+  - {years: "2019–2021", place: "Technical University of Munich", course: "Computational Thermo-Fluid Dynamics (parallel computing sessions)", role: "Lecturer"}
+  - {years: "2015–2017", place: "University of Cambridge", course: "Gas engine and pipe flow experiments", role: "Laboratory demonstrator"}
+  - {years: "2010–2012", place: "Université Libre de Bruxelles", course: "Mathematical Analysis I–II, Linear Algebra, Geometry", role: "Teaching assistant"}
+schools:
+  - {year: "2026", place: "CYPHER COST Action, Brussels", course: "PhD Training School: Scientific Machine Learning for Digital Twins"}
+  - {year: "2024–2025", place: "Politecnico di Torino", course: "PhD course: Machine Learning for Chaotic Systems"}
+  - {year: "2024", place: "CYPHER COST Action, Thessaloniki", course: "PhD Training School: Machine Learning Methods for Reacting Flows"}
+  - {year: "2021", place: "zEPHYR MSCA ITN (online)", course: "Introduction to machine learning"}
+  - {year: "2020", place: "Technical University of Berlin (online)", course: "Week-long course: Machine Learning for Dynamical Systems"}
+  - {year: "2019", place: "KTH Royal Institute of Technology, Stockholm", course: "FLOW/INTERFACE Winter School: Physics-constrained data-driven methods for chaotic flows"}

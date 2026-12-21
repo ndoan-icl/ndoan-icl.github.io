@@ -1,0 +1,6 @@
+<dl class="timeline">
+  {{ range . }}
+    <dt>{{ .years }}</dt>
+    <dd>{{ with .url }}<a href="{{ . }}">{{ end }}{{ .role }}{{ with .url }}</a>{{ end }}{{ with .place }}<br><span class="muted">{{ . }}</span>{{ end }}</dd>
+  {{ end }}
+</dl>

@@ -1,0 +1,42 @@
+baseURL = "https://ndoan-icl.github.io/"
+locale = "en-gb"
+title = "Nguyen Anh Khoa Doan"
+enableRobotsTXT = true
+disableKinds = ["taxonomy", "term", "RSS"]
+
+[params]
+  description = "Associate Professor in Aerospace Engineering, Imperial College London. Scientific machine learning for turbulence, extreme events and reacting flows."
+  affiliation = "Department of Aeronautics, Imperial College London"
+  email = "n[dot]doan[at]imperial[dot]ac[dot]uk"  # written out to avoid spam
+  scholar = "https://scholar.google.com/citations?user=0d-oykQAAAAJ&hl=en"
+  orcid = "https://orcid.org/0000-0002-9890-3173"
+  imperial = "https://profiles.imperial.ac.uk/n.doan"
+
+[menus]
+  [[menus.main]]
+    name = "Home"
+    pageRef = "/"
+    weight = 1
+  [[menus.main]]
+    name = "Research"
+    pageRef = "/research"
+    weight = 2
+  [[menus.main]]
+    name = "Publications"
+    pageRef = "/publications"
+    weight = 3
+  [[menus.main]]
+    name = "Group"
+    pageRef = "/group"
+    weight = 4
+  [[menus.main]]
+    name = "Teaching"
+    pageRef = "/teaching"
+    weight = 5
+  [[menus.main]]
+    name = "Contact"
+    pageRef = "/contact"
+    weight = 6
+
+[markup.goldmark.renderer]
+  unsafe = true

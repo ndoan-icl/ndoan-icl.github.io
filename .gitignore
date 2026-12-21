@@ -1,0 +1,6 @@
+public/
+resources/
+.hugo_build.lock
+cv/build/
+.DS_Store
+cv/*.pdf

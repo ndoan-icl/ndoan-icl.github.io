@@ -1,0 +1,82 @@
+# Group members. Move people from "phd" to "phd_alumni" when they graduate.
+phd:
+  - name: "Matthias Claeys"
+    start: "11/2026"
+    place: "Imperial College London"
+    topic: "Forecasting of extreme events with scientific machine learning"
+  - name: "Nidhi Sonwane"
+    start: "04/2026"
+    place: "Imperial College London"
+    topic: "Machine-learning-based identification of precursors of extreme events"
+  - name: "Youssef Shehata"
+    start: "07/2025"
+    place: "Imperial College London"
+    topic: "Control of extreme events in turbulent flows with scientific machine learning"
+  - name: "Kevin Schuurman"
+    start: "09/2024"
+    place: "Delft University of Technology"
+    with: "Dr R. P. Dwight"
+    topic: "Precursor identification of extreme events in geostrophic flows with scientific machine learning"
+  - name: "Joel Gracia i Sanz"
+    start: "09/2024"
+    place: "Delft University of Technology"
+    with: "Prof. S. Hickel (Horizon Europe Doctoral Network SCALE)"
+    topic: "Data-driven modelling of dual-fuel high-pressure combustion"
+  - name: "Kilian Swannet"
+    start: "09/2022"
+    place: "Delft University of Technology"
+    with: "Dr C. Varriale"
+    topic: "Generative aircraft design synthesis: a machine learning approach to conceptual aircraft design"
+  - name: "Kherlen Jigjid"
+    start: "05/2022"
+    place: "Delft University of Technology, AIFluids Lab"
+    with: "Dr R. P. Dwight"
+    topic: "Data-driven turbulence modelling for wind farms"
+  - name: "Thomas Hunter"
+    start: "11/2021"
+    place: "Delft University of Technology, AIFluids Lab"
+    with: "Prof. F. Avallone and Dr D. Ragni"
+    topic: "AI design methods for the passive control of turbulent trailing-edge noise"
+  - name: "Babak Mohammadikalakoo"
+    start: "09/2021"
+    place: "Delft University of Technology, AIFluids Lab"
+    with: "Prof. M. Kotsonis"
+    topic: "AI-based active control of boundary-layer transition"
+
+phd_alumni:
+  - name: "Nilam Tathawadekar"
+    years: "2019–2024"
+    place: "GE Aviation / Technical University of Munich (MAGISTER project)"
+    with: "Dr M. Lynass, Prof. N. Thuerey and Dr C. Silva"
+    topic: "Deep learning methods for reacting flow modelling and prediction"
+  - name: "Sam Collingbourne"
+    years: "2018–2019"
+    place: "University of Cambridge, DPMMS"
+    with: "Prof. M. Dafermos and Dr L. Magri"
+    topic: "Taming chaos with recurrent neural networks"
+
+msc_alumni:
+  - {name: "Eric Chillon", year: 2025, with: "Dr B. Font and Dr A. K. Lidtke", topic: "Acceleration of an AMG pressure solver using graph neural networks"}
+  - {name: "Maximilian Lagorio", year: 2025, with: "Dr G. E. Elsinga", topic: "Automated identification of large-scale structures"}
+  - {name: "Fran Canillas Negrete", year: 2025, topic: "Machine learning algorithms for airfoil shape optimization"}
+  - {name: "Joost Kooster", year: 2025, with: "Dr M. P. Sitte, Siemens Mobility", topic: "Physics-informed neural networks for train aerodynamics"}
+  - {name: "Camille Derie", year: 2025, with: "Dr M. Ribeiro, Swiss", topic: "Dynamically predicting airliner turnaround time"}
+  - {name: "Sebastian Fernandez Ruiz de Las Cuevas", year: 2025, with: "Dr M. Laureti, DLR", topic: "Gaussian process regression for the prediction of aerodynamic performance"}
+  - {name: "Victor Hernandez Sanchez", year: 2024, topic: "PIV-based surface pressure reconstruction using physics-informed neural networks"}
+  - {name: "Justin Brusche", year: 2024, topic: "Graph-neural-network-accelerated pressure Poisson equation solver"}
+  - {name: "Yuxuan Yang", year: 2024, topic: "Clustering-based techniques for the analysis and control of extreme events in chaotic systems"}
+  - {name: "Alejandro Montoya Santamaría", year: 2024, with: "Dr I. Langella", topic: "Data-driven turbulence modelling for annular magnetohydrodynamic flows"}
+  - {name: "Pablo Gonzalez", year: 2024, with: "Dr M. P. Sitte, Siemens Mobility Austria", topic: "Mixture-fraction-enhanced physics-informed neural networks for flow reconstruction in pool fires"}
+  - {name: "Mihnea Floris", year: 2024, with: "Dr I. Langella", topic: "Flashback detection and suppression in a reheat hydrogen combustor"}
+  - {name: "Vincent Maes", year: 2023, with: "Dr R. Zahn, Airbus Defence and Space", topic: "Deep learning for aerodynamic dataset prediction of combat aircraft"}
+  - {name: "Austin Ramanna", year: 2023, with: "Dr G. E. Elsinga", topic: "Identification of large-scale structures in turbulence"}
+  - {name: "Jochem Veerman", year: 2023, topic: "Hybrid knowledge-based/deep learning reduced-order modelling of high-dimensional chaotic systems"}
+  - {name: "Thomas Wagenaar", year: 2023, topic: "Physics-informed neural networks for highly compressible flows"}
+  - {name: "Rohan Kaushik", year: 2023, topic: "Reduced-order modelling and model-free prediction of chaotic systems using deep learning"}
+  - {name: "Tadeusz Kaniewski", year: 2022, with: "NeuralConcept", topic: "Leveraging physical knowledge to augment neural-network-based surrogate models for simulations"}
+  - {name: "Urszula Golyska", year: 2022, topic: "Data-driven precursor identification of extreme events"}
+  - {name: "Dirk de Boer", year: 2022, with: "Dr M. P. Sitte, Siemens Mobility Austria", topic: "Hidden fluid mechanics for state reconstruction in fires"}
+  - {name: "Dobbin Huang", year: 2021, topic: "Aerodynamic optimization using physics-informed neural networks"}
+  - {name: "Nicolò Miori", year: 2021, with: "Dr R. P. Dwight", topic: "Machine learning of URANS closures for turbulent wake flows"}
+  - {name: "Mathias Lesjak", year: 2020, place: "Technical University of Munich", topic: "Prediction of chaotic systems using hybrid physics-enhanced data-driven models"}
+  - {name: "Gregor Döhner", year: 2019, place: "Technical University of Munich (BSc)", with: "Dr C. Silva", topic: "Hybrid echo state networks and physical approach for the modelling of nonlinear dynamics"}

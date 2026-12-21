@@ -1,0 +1,61 @@
+{{ define "main" }}
+{{ $pubs := hugo.Data.publications }}
+{{ $labels := dict "journal" "Journal article" "chapter" "Book chapter" "proceedings" "Conference proceedings" "other" "Other" }}
+{{ $themes := dict "extreme-events" "Extreme events" "sciml" "Scientific machine learning" "combustion" "Clean combustion" }}
+<h1>{{ .Title }}</h1>
+{{ .Content }}
+<div class="pub-tools">
+  <input id="pub-search" type="search" placeholder="Search titles, authors, venues" aria-label="Search publications">
+  <div class="filters" role="group" aria-label="Filter by type">
+    <button data-type="all" aria-pressed="true">All <span>{{ len $pubs }}</span></button>
+    {{ range $t := slice "journal" "chapter" "proceedings" "other" }}
+      {{ $n := len (where $pubs "type" $t) }}
+      {{ if $n }}<button data-type="{{ $t }}" aria-pressed="false">{{ index $labels $t }} <span>{{ $n }}</span></button>{{ end }}
+    {{ end }}
+  </div>
+  <div class="filters" role="group" aria-label="Filter by research theme">
+    <button data-theme="all" aria-pressed="true">All themes</button>
+    {{ range $k, $v := $themes }}<button data-theme="{{ $k }}" aria-pressed="false">{{ $v }}</button>{{ end }}
+  </div>
+</div>
+<p id="pub-empty" role="status" hidden>No publications match your search.</p>
+{{ $years := slice }}{{ range $pubs }}{{ $years = $years | append .year }}{{ end }}
+{{ range sort (uniq $years) "value" "desc" }}
+{{ $y := . }}
+<section class="pub-year">
+  <h2>{{ $y }}</h2>
+  <ol class="pubs">
+    {{ range where $pubs "year" $y }}{{ partial "pub.html" . }}{{ end }}
+  </ol>
+</section>
+{{ end }}
+
+<h2>Invited and keynote talks</h2>
+<dl class="timeline">
+  {{ range hugo.Data.cv.talks }}<dt>{{ .year }}</dt><dd>{{ .event }} <span class="muted">· {{ .kind }}</span></dd>{{ end }}
+</dl>
+
+<script>
+(function () {
+  var q = document.getElementById('pub-search'), type = 'all', theme = 'all';
+  var typeButtons = document.querySelectorAll('button[data-type]');
+  var themeButtons = document.querySelectorAll('button[data-theme]');
+  function press(set, value, attr) { set.forEach(function (x) { x.setAttribute('aria-pressed', x.dataset[attr] === value); }); }
+  function apply() {
+    var s = q.value.trim().toLowerCase();
+    document.querySelectorAll('.pubs li').forEach(function (li) {
+      li.hidden = !((type === 'all' || li.dataset.type === type) &&
+                    (theme === 'all' || li.dataset.themes.split(' ').indexOf(theme) !== -1) &&
+                    li.textContent.toLowerCase().indexOf(s) !== -1);
+    });
+    document.getElementById('pub-empty').hidden = !!document.querySelector('.pub-year li:not([hidden])');
+    document.querySelectorAll('.pub-year').forEach(function (sec) { sec.hidden = !sec.querySelector('li:not([hidden])'); });
+  }
+  typeButtons.forEach(function (b) { b.addEventListener('click', function () { type = b.dataset.type; press(typeButtons, type, 'type'); apply(); }); });
+  themeButtons.forEach(function (b) { b.addEventListener('click', function () { theme = b.dataset.theme; press(themeButtons, theme, 'theme'); apply(); }); });
+  q.addEventListener('input', apply);
+  var t = new URLSearchParams(location.search).get('theme');
+  if (Array.from(themeButtons).some(function (b) { return b.dataset.theme === t; })) { theme = t; press(themeButtons, t, 'theme'); apply(); }
+})();
+</script>
+{{ end }}

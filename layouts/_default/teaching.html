@@ -1,0 +1,13 @@
+{{ define "main" }}
+{{ $t := hugo.Data.teaching }}
+<h1>{{ .Title }}</h1>
+{{ .Content }}
+<h2>Courses</h2>
+<dl class="timeline">
+  {{ range $t.courses }}<dt>{{ .years }}</dt><dd>{{ .course }}<br><span class="muted">{{ .role }}, {{ .place }}</span></dd>{{ end }}
+</dl>
+<h2>Invited lectures and schools</h2>
+<dl class="timeline">
+  {{ range $t.schools }}<dt>{{ .year }}</dt><dd>{{ .course }}<br><span class="muted">{{ .place }}</span></dd>{{ end }}
+</dl>
+{{ end }}

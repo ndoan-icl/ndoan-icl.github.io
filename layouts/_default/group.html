@@ -1,0 +1,25 @@
+{{ define "main" }}
+{{ $g := hugo.Data.group }}
+<h1>{{ .Title }}</h1>
+{{ .Content }}
+<h2>PhD candidates</h2>
+<ul class="people">
+  {{ range $g.phd }}
+  <li><strong>{{ .name }}</strong> <span class="muted">(since {{ .start }}, {{ .place }}{{ with .with }}; with {{ . }}{{ end }})</span><br>{{ .topic }}</li>
+  {{ end }}
+</ul>
+<h2>PhD alumni</h2>
+<ul class="people">
+  {{ range $g.phd_alumni }}
+  <li><strong>{{ .name }}</strong> <span class="muted">({{ .years }}, {{ .place }}; with {{ .with }})</span><br>{{ .topic }}</li>
+  {{ end }}
+</ul>
+<details>
+  <summary><h2>MSc and BSc alumni ({{ len $g.msc_alumni }})</h2></summary>
+  <ul class="people compact">
+    {{ range $g.msc_alumni }}
+    <li><strong>{{ .name }}</strong> <span class="muted">({{ .year }}, {{ with .place }}{{ . }}{{ else }}TU Delft{{ end }}{{ with .with }}; with {{ . }}{{ end }})</span><br>{{ .topic }}</li>
+    {{ end }}
+  </ul>
+</details>
+{{ end }}

@@ -1,0 +1,617 @@
+# Publications. Single source for the website and for the CV (cv/publist.tex is generated from this file).
+# Fields: type (journal | chapter | proceedings | other), year, title, authors, venue, volume, pages, doi, url, note, status,
+#         themes (any of extreme-events, sciml, combustion; lists the paper on the research page),
+#         selected (true to show the paper under "Selected publications" on the home page).
+
+- type: journal
+  year: 2026
+  title: "Data-driven control of extreme events in turbulent flows through latent space clustering"
+  authors: "Y. Shehata, K. Schuurman, P. Domínguez Estévez & N. A. K. Doan"
+  venue: "Physical Review Fluids"
+  volume: "11"
+  pages: "093902"
+  doi: "10.1103/JBGR-WSNN"
+  themes: [extreme-events, sciml]
+  selected: true
+
+- type: journal
+  year: 2026
+  title: "Linear Stability Analysis of Wall-Bounded Flows Across Anisotropic Porous Media"
+  authors: "T. P. Hunter, N. A. K. Doan, F. Avallone & D. Ragni"
+  venue: "AIAA Journal"
+  volume: "64"
+  pages: "6438–6451"
+  doi: "10.2514/1.J066507"
+
+- type: journal
+  year: 2026
+  title: "A reinforcement-learning framework for the control of fuel-vapour stratification via oscillating electric fields"
+  authors: "N. A. K. Doan, N. Singh Lalli, B. Mohammadikalakoo & A. Giusti"
+  venue: "Proceedings of the Combustion Institute"
+  volume: "42"
+  pages: "106558"
+  doi: "10.1016/j.proci.2026.106558"
+  themes: [extreme-events, sciml, combustion]
+
+- type: journal
+  year: 2026
+  title: "An experimental particle swarm optimization-driven real-time control of Tollmien–Schlichting waves on a flat plate"
+  authors: "G. Salomone, B. Mohammadikalakoo, S. García Villasol, N. A. K. Doan, C. S. Greco & M. Kotsonis"
+  venue: "Physics of Fluids"
+  volume: "38"
+  pages: "074118"
+  doi: "10.1063/5.0340217"
+  themes: [extreme-events, sciml]
+
+- type: journal
+  year: 2026
+  title: "A roadmap for decarbonizing energy-intensive industries with renewable synthetic fuels and digital technologies"
+  authors: "A. Parente, G. Sorrentino, P. Sabia, C. Mounaim-Rousselle, V. Jozsa, M. de Joannon, F. Battin-Leclerc, A. Attili, F. Ferraro, P. E. Lapenna, D. Mira, A. Cuoci, G. Magnotti, N. A. K. Doan, K. Bizon, P. Cinnella, M. A. Mendez, L. Vervisch, E. Petlenkov, A. E. Onile, P. Gorm Larsen, R. Ragucci, A. Kazagic, A. Della Rocca, J. Leicher, I. El Helou, T. Lima Silva, G. Skevis & C. Caccamo"
+  venue: "Journal of Physics: Energy"
+  volume: "8"
+  pages: "021501"
+  doi: "10.1088/2515-7655/ae67a4"
+  note: "Roadmap article"
+  themes: [combustion]
+
+- type: journal
+  year: 2026
+  title: "On the Relation Between Presumed FDF, Subgrid Variance and Flame Speed in the Wrinkled Flamelet Regime: An A Posteriori Analysis"
+  authors: "I. Langella & N. A. K. Doan"
+  venue: "Flow, Turbulence and Combustion"
+  volume: "116"
+  pages: "56"
+  doi: "10.1007/s10494-026-00752-0"
+  themes: [combustion]
+
+- type: journal
+  year: 2026
+  title: "Characterization of Communicating Turbulent Grazing Flows Through a Resolved Porous Medium"
+  authors: "T. P. Hunter, F. Avallone, N. A. K. Doan & D. Ragni"
+  venue: "Flow, Turbulence and Combustion"
+  volume: "116"
+  pages: "10"
+  doi: "10.1007/s10494-025-00711-1"
+
+- type: journal
+  year: 2026
+  title: "State space approach to identify precursors to extreme events in turbulence"
+  authors: "K. Schuurman, R. P. Dwight & N. A. K. Doan"
+  venue: "Physical Review Fluids"
+  volume: "11"
+  pages: "114402"
+  doi: "10.1103/qqnz-d224"
+  themes: [extreme-events]
+
+- type: journal
+  year: 2025
+  title: "Effects of intense strain on flame structure and NOx generation in turbulent counterflow lean-premixed hydrogen flames"
+  authors: "M. Fathi, S. Hickel, N. A. K. Doan & I. Langella"
+  venue: "Combustion and Flame"
+  volume: "282"
+  pages: "114459"
+  doi: "10.1016/j.combustflame.2025.114459"
+  themes: [combustion]
+
+- type: journal
+  year: 2025
+  title: "Effect of strain on thermoacoustic characteristics of lean premixed hydrogen flames"
+  authors: "E. Böncü, N. A. K. Doan & I. Langella"
+  venue: "International Journal of Spray and Combustion Dynamics"
+  volume: "17"
+  pages: "43–51"
+  doi: "10.1177/17568277251387948"
+  themes: [combustion]
+
+- type: journal
+  year: 2025
+  title: "Real-time single-step deep reinforcement learning framework for control of Tollmien-Schlichting waves"
+  authors: "B. Mohammadikalakoo, M. Kotsonis & N. A. K. Doan"
+  venue: "Physical Review Fluids"
+  volume: "10"
+  pages: "124902"
+  doi: "10.1103/pshh-6txb"
+  themes: [extreme-events, sciml]
+  selected: true
+
+- type: journal
+  year: 2025
+  title: "Discovery of a Physically Interpretable Data-Driven Wind-Turbine Wake Model"
+  authors: "K. Jigjid, A. Eidi, N. A. K. Doan & R. P. Dwight"
+  venue: "Flow, Turbulence and Combustion"
+  volume: "115"
+  pages: "1181–1207"
+  doi: "10.1007/s10494-025-00679-y"
+  themes: [sciml]
+
+- type: journal
+  year: 2025
+  title: "Data-Driven Turbulence Modelling for Magnetohydrodynamic Flows in Annular Pipes"
+  authors: "A. Montoya Santamaría, T. Buchanan, F. Fico, I. Langella, R. P. Dwight & N. A. K. Doan"
+  venue: "Flow, Turbulence and Combustion"
+  volume: "115"
+  pages: "567–602"
+  doi: "10.1007/s10494-025-00668-1"
+  themes: [sciml]
+
+- type: journal
+  year: 2025
+  title: "Flashback Prevention in a Hydrogen-Fueled Reheat Combustor by Water Injection Optimized With Global Sensitivity Analysis"
+  authors: "P. Rouco Pousada, N. A. K. Doan, K. Aditya, M. Düsing, A. Ciani & I. Langella"
+  venue: "Journal of Engineering for Gas Turbines and Power"
+  volume: "147"
+  pages: "061021"
+  doi: "10.1115/1.4066895"
+  note: "Best Paper Award, ASME Turbo Expo 2024"
+  themes: [extreme-events, combustion]
+
+- type: chapter
+  year: 2025
+  title: "MILD combustion"
+  authors: "N. A. K. Doan, M. T. Lewandowski, A. A. V. Perpignan & D. Roekaerts"
+  venue: "Numerical Modeling of Turbulent Combustion, L. Vervisch & P. Domingo (eds.), Elsevier"
+  pages: "325–375"
+  doi: "10.1016/b978-0-44-329158-6.00013-6"
+  themes: [combustion]
+
+- type: proceedings
+  year: 2025
+  title: "Cluster-Based Reduced-Order Modelling and Control for Chaotic Systems with Extreme Events"
+  authors: "Y. Yang & N. A. K. Doan"
+  venue: "Computational Science – ICCS 2025, Lecture Notes in Computer Science"
+  volume: "15910"
+  pages: "3–17"
+  doi: "10.1007/978-3-031-97567-7_1"
+  themes: [extreme-events, sciml]
+
+- type: journal
+  year: 2024
+  title: "Data-driven identification of precursors of flashback in a lean hydrogen reheat combustor"
+  authors: "M. Floris, T. Shiva Sai, D. Nayak, I. Langella, K. Aditya & N. A. K. Doan"
+  venue: "Proceedings of the Combustion Institute"
+  volume: "40"
+  pages: "105524"
+  doi: "10.1016/j.proci.2024.105524"
+  themes: [extreme-events, sciml, combustion]
+  selected: true
+
+- type: journal
+  year: 2024
+  title: "Control of Tollmien-Schlichting waves using particle swarm optimization"
+  authors: "B. Mohammadikalakoo, M. Kotsonis & N. A. K. Doan"
+  venue: "Physics of Fluids"
+  volume: "36"
+  pages: "124130"
+  doi: "10.1063/5.0243518"
+  themes: [extreme-events, sciml]
+
+- type: journal
+  year: 2024
+  title: "Physics-informed neural networks for dense reconstruction of vortex rings from particle tracking velocimetry"
+  authors: "B. Steinfurth, A. Hassanein, N. A. K. Doan & F. Scarano"
+  venue: "Physics of Fluids"
+  volume: "36"
+  pages: "095110"
+  doi: "10.1063/5.0212585"
+  themes: [sciml]
+
+- type: proceedings
+  year: 2024
+  title: "Towards Universal Parameterization: Using Variational Autoencoders to Parameterize Airfoils"
+  authors: "K. Swannet, C. Varriale & N. A. K. Doan"
+  venue: "AIAA SciTech 2024 Forum"
+  doi: "10.2514/6.2024-0686"
+  themes: [sciml]
+
+- type: proceedings
+  year: 2024
+  title: "Aerodynamic Characterisation of Communicating Turbulent Boundary Layers Through a Porous Medium Subjected to a Pressure Differential"
+  authors: "T. P. Hunter, F. Avallone, N. A. K. Doan & D. Ragni"
+  venue: "30th AIAA/CEAS Aeroacoustics Conference"
+  doi: "10.2514/6.2024-3049"
+
+- type: journal
+  year: 2023
+  title: "Predicting turbulent dynamics with the convolutional autoencoder echo state network"
+  authors: "A. Racca, N. A. K. Doan & L. Magri"
+  venue: "Journal of Fluid Mechanics"
+  volume: "975"
+  pages: "A2"
+  doi: "10.1017/jfm.2023.716"
+  themes: [sciml]
+  selected: true
+
+- type: journal
+  year: 2023
+  title: "Incomplete to complete multiphysics forecasting: a hybrid approach for learning unknown phenomena"
+  authors: "N. Tathawadekar, N. A. K. Doan, C. Silva & N. Thuerey"
+  venue: "Data-Centric Engineering"
+  volume: "4"
+  pages: "e27"
+  doi: "10.1017/dce.2023.20"
+  themes: [sciml]
+
+- type: journal
+  year: 2023
+  title: "A priori and a posteriori analysis of flamelet modeling for large-eddy simulations of a non-adiabatic backward-facing step"
+  authors: "B. Kruljevic, N. A. K. Doan, P. Breda, M. Pfitzner & I. Langella"
+  venue: "Physics of Fluids"
+  volume: "35"
+  pages: "055114"
+  doi: "10.1063/5.0141108"
+  themes: [combustion]
+
+- type: journal
+  year: 2023
+  title: "SGS Reaction rate modelling for MILD combustion based on machine-learning combustion mode classification: Development and a priori study"
+  authors: "K. Jigjid, Y. Minamoto, N. A. K. Doan & M. Tanahashi"
+  venue: "Proceedings of the Combustion Institute"
+  volume: "39"
+  pages: "4489–4499"
+  doi: "10.1016/j.proci.2022.07.020"
+  themes: [sciml, combustion]
+
+- type: proceedings
+  year: 2023
+  title: "Clustering-Based Identification of Precursors of Extreme Events in Chaotic Systems"
+  authors: "U. Golyska & N. A. K. Doan"
+  venue: "Computational Science – ICCS 2023, Lecture Notes in Computer Science"
+  volume: "14076"
+  pages: "313–327"
+  doi: "10.1007/978-3-031-36027-5_23"
+  themes: [extreme-events, sciml]
+
+- type: proceedings
+  year: 2023
+  title: "Convolutional Autoencoder for the Spatiotemporal Latent Representation of Turbulence"
+  authors: "N. A. K. Doan, A. Racca & L. Magri"
+  venue: "Computational Science – ICCS 2023, Lecture Notes in Computer Science"
+  volume: "14076"
+  pages: "328–335"
+  doi: "10.1007/978-3-031-36027-5_24"
+  themes: [sciml]
+
+- type: proceedings
+  year: 2023
+  title: "Towards reconstruction of acoustic fields via physics-informed neural networks"
+  authors: "K. Niebler, P. Bonnaire, N. A. K. Doan & C. Silva"
+  venue: "INTER-NOISE and NOISE-CON Congress and Conference Proceedings"
+  volume: "265"
+  pages: "4773–4782"
+  doi: "10.3397/IN_2022_0690"
+  themes: [sciml]
+
+- type: proceedings
+  year: 2023
+  title: "Physical quantities reconstruction in reacting flows with deep learning"
+  authors: "N. Tathawadekar, C. Silva, M. P. Sitte & N. A. K. Doan"
+  venue: "INTER-NOISE and NOISE-CON Congress and Conference Proceedings"
+  volume: "265"
+  pages: "1645–1656"
+  doi: "10.3397/IN_2022_0235"
+  themes: [sciml, combustion]
+
+- type: proceedings
+  year: 2023
+  title: "Numerical investigation of communicating turbulent boundary layers through porous media"
+  authors: "T. P. Hunter, N. A. K. Doan, F. Avallone & D. Ragni"
+  venue: "INTER-NOISE and NOISE-CON Congress and Conference Proceedings"
+  volume: "268"
+  pages: "834–840"
+  doi: "10.3397/IN_2023_0133"
+
+- type: journal
+  year: 2022
+  title: "Velocity reconstruction in puffing pool fires with physics-informed neural networks"
+  authors: "M. P. Sitte & N. A. K. Doan"
+  venue: "Physics of Fluids"
+  volume: "34"
+  pages: "087124"
+  doi: "10.1063/5.0097496"
+  themes: [sciml]
+
+- type: journal
+  year: 2022
+  title: "Multiscale analysis of turbulence-flame interaction based on measurements in premixed flames"
+  authors: "F. Chantriaux, T. Quenouille, N. A. K. Doan, N. Swaminathan, Y. Hardalupas & A. M. K. P. Taylor"
+  venue: "Combustion and Flame"
+  volume: "239"
+  pages: "111982"
+  doi: "10.1016/j.combustflame.2022.111982"
+  themes: [combustion]
+
+- type: chapter
+  year: 2022
+  title: "Direct numerical simulations of flameless combustion"
+  authors: "N. A. K. Doan"
+  venue: "Fundamentals of Low Emission Flameless Combustion and Its Applications, S. H. Hosseini (ed.), Elsevier"
+  pages: "221–260"
+  doi: "10.1016/b978-0-323-85244-9.00002-2"
+  themes: [combustion]
+
+- type: proceedings
+  year: 2022
+  title: "Convolutional autoencoded echo state network for the prediction of extreme events in turbulence"
+  authors: "N. A. K. Doan, A. Racca & L. Magri"
+  venue: "Proceedings of the Summer Program, Center for Turbulence Research"
+  pages: "97–106"
+  url: "https://web.stanford.edu/group/ctr/ctrsp22/ii05_Doan.pdf"
+  themes: [extreme-events, sciml]
+
+- type: proceedings
+  year: 2022
+  title: "On interpretability and proper latent decomposition of autoencoders"
+  authors: "L. Magri & N. A. K. Doan"
+  venue: "Proceedings of the Summer Program, Center for Turbulence Research"
+  pages: "107–115"
+  url: "https://web.stanford.edu/group/ctr/ctrsp22/ii06_Magri.pdf"
+  themes: [sciml]
+
+- type: journal
+  year: 2021
+  title: "Chaotic systems learning with hybrid Echo State Network/Proper Orthogonal Decomposition based model"
+  authors: "M. Lesjak & N. A. K. Doan"
+  venue: "Data-Centric Engineering"
+  volume: "2"
+  pages: "e16"
+  doi: "10.1017/dce.2021.17"
+  themes: [sciml]
+
+- type: journal
+  year: 2021
+  title: "Short- and long-term predictions of chaotic flows and extreme events: a physics-constrained reservoir computing approach"
+  authors: "N. A. K. Doan, W. Polifke & L. Magri"
+  venue: "Proceedings of the Royal Society of London A"
+  volume: "477"
+  pages: "20210135"
+  doi: "10.1098/rspa.2021.0135"
+  themes: [extreme-events, sciml]
+  selected: true
+
+- type: journal
+  year: 2021
+  title: "Identification of combustion mode under MILD conditions using Chemical Explosive Mode Analysis"
+  authors: "N. A. K. Doan, S. Bansude, K. Osawa, Y. Minamoto, T. Lu, J. H. Chen & N. Swaminathan"
+  venue: "Proceedings of the Combustion Institute"
+  volume: "38"
+  pages: "5415–5422"
+  doi: "10.1016/j.proci.2020.06.293"
+  themes: [combustion]
+
+- type: journal
+  year: 2021
+  title: "Modeling of the nonlinear flame response of a Bunsen-type flame via multi-layer perceptron"
+  authors: "N. Tathawadekar, N. A. K. Doan, C. Silva & N. Thuerey"
+  venue: "Proceedings of the Combustion Institute"
+  volume: "38"
+  pages: "6261–6269"
+  doi: "10.1016/j.proci.2020.07.115"
+  themes: [combustion]
+
+- type: journal
+  year: 2021
+  title: "An a-priori assessment of the Partially Stirred Reactor (PaSR) model for MILD combustion"
+  authors: "S. Iavarone, A. Pequin, Z. X. Chen, N. A. K. Doan, N. Swaminathan & A. Parente"
+  venue: "Proceedings of the Combustion Institute"
+  volume: "38"
+  pages: "5403–5414"
+  doi: "10.1016/j.proci.2020.06.234"
+  themes: [combustion]
+
+- type: chapter
+  year: 2021
+  title: "MILD Combustion"
+  authors: "Y. Minamoto, N. A. K. Doan & N. Swaminathan"
+  venue: "Advanced Turbulent Combustion Physics and Applications, N. Swaminathan, X.-S. Bai, N. E. L. Haugen, C. Fureby & G. Brethouwer (eds.), Cambridge University Press"
+  pages: "240–280"
+  doi: "10.1017/9781108671422.007"
+  themes: [combustion]
+
+- type: proceedings
+  year: 2021
+  title: "Auto-Encoded Reservoir Computing for Turbulence Learning"
+  authors: "N. A. K. Doan, W. Polifke & L. Magri"
+  venue: "Computational Science – ICCS 2021, Lecture Notes in Computer Science"
+  volume: "12746"
+  pages: "344–351"
+  doi: "10.1007/978-3-030-77977-1_27"
+  themes: [sciml]
+
+- type: journal
+  year: 2020
+  title: "Physics-informed echo state networks"
+  authors: "N. A. K. Doan, W. Polifke & L. Magri"
+  venue: "Journal of Computational Science"
+  volume: "47"
+  pages: "101237"
+  doi: "10.1016/j.jocs.2020.101237"
+  themes: [sciml]
+  selected: true
+
+- type: chapter
+  year: 2020
+  title: "Physics-Informed Data-Driven Prediction of Turbulent Reacting Flows with Lyapunov Analysis and Sequential Data Assimilation"
+  authors: "L. Magri & N. A. K. Doan"
+  venue: "Data Analysis for Direct Numerical Simulations of Turbulent Combustion, H. Pitsch & A. Attili (eds.), Springer"
+  pages: "177–196"
+  doi: "10.1007/978-3-030-44718-2_9"
+  themes: [sciml, combustion]
+
+- type: proceedings
+  year: 2020
+  title: "Learning Hidden States in a Chaotic System: A Physics-Informed Echo State Network Approach"
+  authors: "N. A. K. Doan, W. Polifke & L. Magri"
+  venue: "Computational Science – ICCS 2020, Lecture Notes in Computer Science"
+  volume: "12142"
+  pages: "117–123"
+  doi: "10.1007/978-3-030-50433-5_9"
+  themes: [sciml]
+
+- type: other
+  year: 2020
+  title: "First-principles machine learning for COVID-19 modeling"
+  authors: "L. Magri & N. A. K. Doan"
+  venue: "SIAM News"
+  volume: "53"
+  url: "https://www.siam.org/publications/siam-news/articles/first-principles-machine-learning-for-covid-19-modeling/"
+  themes: [sciml]
+
+- type: journal
+  year: 2019
+  title: "Analysis of Markers for Combustion Mode and Heat Release in MILD Combustion Using DNS Data"
+  authors: "N. A. K. Doan & N. Swaminathan"
+  venue: "Combustion Science and Technology"
+  volume: "191"
+  pages: "1059–1078"
+  doi: "10.1080/00102202.2019.1610746"
+  themes: [combustion]
+
+- type: journal
+  year: 2019
+  title: "Filtered reaction rate modelling in moderate and high Karlovitz number flames: an a priori analysis"
+  authors: "T. Nilsson, R. Yu, N. A. K. Doan, I. Langella, N. Swaminathan & X. S. Bai"
+  venue: "Flow, Turbulence and Combustion"
+  volume: "103"
+  pages: "643–665"
+  doi: "10.1007/s10494-019-00038-8"
+  themes: [combustion]
+
+- type: journal
+  year: 2019
+  title: "A priori analysis of sub-grid variance of a reactive scalar using DNS data of high Ka flames"
+  authors: "T. Nilsson, I. Langella, N. A. K. Doan, N. Swaminathan, R. Yu & X. S. Bai"
+  venue: "Combustion Theory and Modelling"
+  volume: "23"
+  pages: "885–906"
+  doi: "10.1080/13647830.2019.1600033"
+  themes: [combustion]
+
+- type: journal
+  year: 2019
+  title: "Autoignition and flame propagation in non-premixed MILD combustion"
+  authors: "N. A. K. Doan & N. Swaminathan"
+  venue: "Combustion and Flame"
+  volume: "201"
+  pages: "234–243"
+  doi: "10.1016/j.combustflame.2018.12.025"
+  themes: [combustion]
+  selected: true
+
+- type: journal
+  year: 2019
+  title: "Role of radicals on MILD combustion inception"
+  authors: "N. A. K. Doan & N. Swaminathan"
+  venue: "Proceedings of the Combustion Institute"
+  volume: "37"
+  pages: "4539–4546"
+  doi: "10.1016/j.proci.2018.07.038"
+  themes: [combustion]
+
+- type: journal
+  year: 2019
+  title: "Study of polycyclic aromatic hydrocarbons (PAHs) in hydrogen-enriched methane diffusion flames"
+  authors: "C. Ezenwajiaku, M. Talibi, N. A. K. Doan, N. Swaminathan & R. Balachandran"
+  venue: "International Journal of Hydrogen Energy"
+  volume: "44"
+  pages: "7642–7655"
+  doi: "10.1016/j.ijhydene.2019.01.253"
+  themes: [combustion]
+
+- type: proceedings
+  year: 2019
+  title: "Physics-Informed Echo State Networks for Chaotic Systems Forecasting"
+  authors: "N. A. K. Doan, W. Polifke & L. Magri"
+  venue: "Computational Science – ICCS 2019, Lecture Notes in Computer Science"
+  volume: "11539"
+  pages: "192–198"
+  doi: "10.1007/978-3-030-22747-0_15"
+  themes: [sciml]
+
+- type: journal
+  year: 2018
+  title: "Scale locality of the energy cascade using real space quantities"
+  authors: "N. A. K. Doan, N. Swaminathan, P. A. Davidson & M. Tanahashi"
+  venue: "Physical Review Fluids"
+  volume: "3"
+  pages: "084601"
+  doi: "10.1103/PhysRevFluids.3.084601"
+
+- type: journal
+  year: 2018
+  title: "DNS of MILD combustion with mixture fraction variations"
+  authors: "N. A. K. Doan, N. Swaminathan & Y. Minamoto"
+  venue: "Combustion and Flame"
+  volume: "189"
+  pages: "173–189"
+  doi: "10.1016/j.combustflame.2017.10.030"
+  themes: [combustion]
+
+- type: journal
+  year: 2018
+  title: "Study of subgrid scale velocity models for reacting and non-reacting flows"
+  authors: "I. Langella, N. A. K. Doan, N. Swaminathan & S. Pope"
+  venue: "Physical Review Fluids"
+  volume: "3"
+  pages: "054602"
+  doi: "10.1103/PhysRevFluids.3.054602"
+  themes: [combustion]
+
+- type: journal
+  year: 2018
+  title: "A priori investigation of subgrid correlation of mixture fraction and progress variable in partially premixed flames"
+  authors: "Z. X. Chen, N. A. K. Doan, S. Ruan, I. Langella & N. Swaminathan"
+  venue: "Combustion Theory and Modelling"
+  volume: "22"
+  pages: "862–882"
+  doi: "10.1080/13647830.2018.1459862"
+  themes: [combustion]
+
+- type: journal
+  year: 2018
+  title: "Numerical study of a cyclonic combustor under moderate or intense low-oxygen dilution conditions using non-adiabatic tabulated chemistry"
+  authors: "Z. X. Chen, N. A. K. Doan, X. J. Lv, N. Swaminathan, G. Ceriello, G. Sorrentino & A. Cavaliere"
+  venue: "Energy & Fuels"
+  volume: "32"
+  pages: "10256–10265"
+  doi: "10.1021/acs.energyfuels.8b01103"
+  themes: [combustion]
+
+- type: journal
+  year: 2018
+  title: "Multiscale analysis of head-on quenching premixed turbulent flames"
+  authors: "U. Ahmed, N. A. K. Doan, J. Lai, M. Klein, N. Chakraborty & N. Swaminathan"
+  venue: "Physics of Fluids"
+  volume: "30"
+  pages: "105102"
+  doi: "10.1063/1.5047061"
+  themes: [combustion]
+
+- type: journal
+  year: 2018
+  title: "Assessment of SGS closure for isochoric combustion of hydrogen-air mixture"
+  authors: "G. Ghiasi, N. A. K. Doan, N. Swaminathan, B. Yenerdag, Y. Minamoto & M. Tanahashi"
+  venue: "International Journal of Hydrogen Energy"
+  volume: "43"
+  pages: "8105–8115"
+  doi: "10.1016/j.ijhydene.2018.02.140"
+  themes: [combustion]
+
+- type: journal
+  year: 2017
+  title: "Multiscale analysis of turbulence-flame interaction in premixed flames"
+  authors: "N. A. K. Doan, N. Swaminathan & N. Chakraborty"
+  venue: "Proceedings of the Combustion Institute"
+  volume: "36"
+  pages: "1929–1935"
+  doi: "10.1016/j.proci.2016.07.111"
+  themes: [combustion]
+
+- type: journal
+  year: 2017
+  title: "Simulation of MILD Combustion using Perfectly Stirred Reactor Model"
+  authors: "Z. Chen, V. M. Reddy, S. Ruan, N. A. K. Doan, W. L. Roberts & N. Swaminathan"
+  venue: "Proceedings of the Combustion Institute"
+  volume: "36"
+  pages: "4279–4286"
+  doi: "10.1016/j.proci.2016.06.007"
+  themes: [combustion]

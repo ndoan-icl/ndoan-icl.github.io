@@ -1,0 +1,26 @@
+# Short CV shown on the home page.
+positions:
+  - {years: "2026–", role: "Associate Professor in Aerospace Engineering", place: "Department of Aeronautics, Imperial College London", url: "https://profiles.imperial.ac.uk/n.doan"}
+  - {years: "2021–2025", role: "Assistant Professor in AI for Fluid Mechanics; co-director of the AIFluids Lab", place: "Faculty of Aerospace Engineering, Delft University of Technology", url: "https://www.tudelft.nl/en/ai/aifluids"}
+  - {years: "2018–2021", role: "TUM-IAS Postdoctoral Fellow", place: "Institute for Advanced Study, Technical University of Munich"}
+education:
+  - {years: "2014–2018", role: "PhD in Engineering (Qualcomm European Scholar, Honorary Cambridge Trust Scholar)", place: "University of Cambridge"}
+  - {years: "2011–2014", role: "Diplôme d'ingénieur (MSc) in Aerospace Engineering; MRes", place: "ISAE-SUPAERO and Université Toulouse III"}
+  - {years: "2008–2014", role: "BSc in Electromechanical Engineering; MSc in Aeronautical Engineering (summa cum laude)", place: "Université Libre de Bruxelles"}
+roles:
+  - {years: "2025–2030", role: "ERC Starting Grant CONTEXT: Control of extreme events in turbulent flows with scientific machine learning"}
+  - {years: "2026–", role: "Executive Editor, Data-Centric Engineering (Cambridge University Press)"}
+  - {years: "2021–", role: "Management Committee member and working group leader, CYPHER COST Action", url: "https://cypher.ulb.be/"}
+talks:
+  - {year: "2027", event: "ERCOFTAC SIG33, Nicosia", kind: "Keynote"}
+  - {year: "2025", event: "Institute of Physics, Physics-Enhancing Machine Learning, London", kind: "Keynote"}
+  - {year: "2025", event: "40 under 40 e-lecture series on combustion, Belgian Section of the Combustion Institute", kind: "Invited seminar"}
+  - {year: "2025", event: "Centrum Wiskunde & Informatica, Amsterdam", kind: "Invited seminar"}
+  - {year: "2025", event: "University of Vigo", kind: "Invited seminar"}
+  - {year: "2025", event: "Imperial College London", kind: "Invited seminar"}
+  - {year: "2025", event: "von Karman Institute, Brussels", kind: "Invited seminar"}
+  - {year: "2024", event: "Technical University of Munich", kind: "Invited seminar"}
+  - {year: "2023", event: "COMBURA 2023, Eindhoven", kind: "Keynote"}
+  - {year: "2023", event: "Technical University of Berlin", kind: "Invited seminar"}
+  - {year: "2023", event: "Indian Institute of Science, Bangalore", kind: "Invited seminar"}
+  - {year: "2019", event: "TUM Institute for Advanced Study General Assembly, Raitenhaslach", kind: "Keynote"}

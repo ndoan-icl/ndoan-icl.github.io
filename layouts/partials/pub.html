@@ -1,0 +1,21 @@
+{{/* One publication entry. Context: a map from data/publications.yaml. */}}
+{{ $labels := dict "journal" "Journal article" "chapter" "Book chapter" "proceedings" "Conference proceedings" "other" "Other" }}
+{{ $bibtype := dict "journal" "article" "chapter" "incollection" "proceedings" "inproceedings" "other" "misc" }}
+{{ $venuefield := dict "journal" "journal" "chapter" "booktitle" "proceedings" "booktitle" "other" "howpublished" }}
+{{ $names := split (replace .authors " & " ", ") ", " }}
+{{ $surname := index (last 1 (split (index $names 0) " ")) 0 }}
+{{ $key := printf "%s%d%s" $surname .year (index (split .title " ") 0) | lower | replaceRE `[^a-z0-9]` "" }}
+{{ $bib := printf "@%s{%s,\n  author = {%s},\n  title = {%s},\n  %s = {%s},\n  year = {%d}" (index $bibtype .type) $key (delimit $names " and ") .title (index $venuefield .type) .venue .year }}
+{{ with .volume }}{{ $bib = printf "%s,\n  volume = {%s}" $bib . }}{{ end }}
+{{ with .pages }}{{ $bib = printf "%s,\n  pages = {%s}" $bib (replace . "–" "--") }}{{ end }}
+{{ with .doi }}{{ $bib = printf "%s,\n  doi = {%s}" $bib . }}{{ end }}
+{{ with .url }}{{ $bib = printf "%s,\n  url = {%s}" $bib . }}{{ end }}
+{{ $bib = printf "%s\n}" $bib }}
+<li data-type="{{ .type }}" data-themes="{{ delimit (.themes | default slice) " " }}">
+  <span class="tag">{{ index $labels .type }}</span>
+  {{ if .doi }}<a class="pub-title" href="https://doi.org/{{ .doi }}">{{ .title }}</a>{{ else if .url }}<a class="pub-title" href="{{ .url }}">{{ .title }}</a>{{ else }}<span class="pub-title">{{ .title }}</span>{{ end }}
+  <span class="authors">{{ replace (htmlEscape .authors) "N. A. K. Doan" "<strong>N. A. K. Doan</strong>" | safeHTML }}</span>
+  <span class="venue"><em>{{ .venue }}</em>{{ with .volume }} {{ . }}{{ end }}{{ with .pages }}, {{ . }}{{ end }} ({{ with .status }}{{ . }}{{ else }}{{ $.year }}{{ end }})</span>
+  {{ with .note }}<span class="note">{{ . }}</span>{{ end }}
+  {{ if not .nobib }}<button class="bib" type="button" data-bib="{{ $bib }}" aria-label="Copy BibTeX for {{ .title }}">Copy BibTeX</button>{{ end }}
+</li>

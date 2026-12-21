@@ -1,0 +1,10 @@
+{{ $src := .Get "src" }}
+<figure class="media{{ with .Get "class" }} {{ . }}{{ end }}">
+  <picture>
+    {{ if strings.HasSuffix $src ".webp" }}
+    <source media="(prefers-reduced-motion: reduce)" srcset="{{ replace $src ".webp" "-still.webp" | relURL }}">
+    {{ end }}
+    <img src="{{ $src | relURL }}" alt="{{ .Get "alt" }}" loading="lazy">
+  </picture>
+  <figcaption>{{ .Get "caption" }}</figcaption>
+</figure>

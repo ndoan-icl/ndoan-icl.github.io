@@ -1,0 +1,21 @@
+<script>
+document.addEventListener('click', async function (event) {
+  const button = event.target.closest('button.bib');
+  if (!button) return;
+  const label = button.textContent;
+  button.disabled = true;
+  try {
+    await navigator.clipboard.writeText(button.dataset.bib);
+    button.textContent = 'Copied';
+    setTimeout(function () { button.textContent = label; button.disabled = false; }, 1500);
+  } catch {
+    const field = document.createElement('textarea');
+    field.className = 'bib-fallback';
+    field.setAttribute('aria-label', 'BibTeX citation');
+    field.readOnly = true;
+    field.value = button.dataset.bib;
+    button.replaceWith(field);
+    field.select();
+  }
+});
+</script>

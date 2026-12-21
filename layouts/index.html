@@ -1,0 +1,40 @@
+{{ define "main" }}
+{{ $cv := hugo.Data.cv }}
+<section class="hero">
+  <img class="portrait" src="{{ "img/doan.jpg" | relURL }}" alt="Portrait of Nguyen Anh Khoa Doan" width="594" height="800">
+  <div>
+    <h1>Nguyen Anh Khoa Doan</h1>
+    <p class="subtitle">Associate Professor in Aerospace Engineering<br>{{ site.Params.affiliation }}</p>
+    {{ .Content }}
+    {{ partial "links.html" . }}
+  </div>
+</section>
+
+<section aria-labelledby="research-themes">
+  <h2 id="research-themes">Research themes</h2>
+  <ul class="research-themes">
+    <li><a href="{{ "research/#extreme-events-precursors-prediction-and-control" | relURL }}">Extreme events</a></li>
+    <li><a href="{{ "research/#scientific-machine-learning-for-turbulence" | relURL }}">Scientific machine learning</a></li>
+    <li><a href="{{ "research/#clean-combustion" | relURL }}">Clean combustion</a></li>
+  </ul>
+</section>
+
+<section>
+  <h2>Selected publications</h2>
+  <ol class="pubs">
+    {{ range first 3 (sort (where hugo.Data.publications "selected" true) "year" "desc") }}
+      {{ partial "pub.html" . }}
+    {{ end }}
+  </ol>
+  <p><a href="{{ relref . "publications" }}">All publications →</a></p>
+</section>
+
+<section>
+  <h2>Positions</h2>
+  {{ partial "timeline.html" $cv.positions }}
+  <h2>Education</h2>
+  {{ partial "timeline.html" $cv.education }}
+  <h2>Grants and roles</h2>
+  {{ partial "timeline.html" $cv.roles }}
+</section>
+{{ end }}
