@@ -27,13 +27,3 @@ Combustion will remain part of the energy mix for decades, so emissions and inst
 {{< figure-media src="media/mild-heat-release.webp" alt="Animation of heat release in MILD combustion" caption="Morphology of the heat release rate in MILD combustion from direct numerical simulation." >}}
 
 {{< theme-pubs "combustion" 3 >}}
-
-## Industry and consultancy
-
-We offer scientific consultancy to companies that work with turbulent and reacting flows. Our expertise covers
-
-- high-fidelity and reduced-order simulation of turbulent and reacting flows;
-- machine-learning methods for flow reconstruction, forecasting and control;
-- combustion modelling, including hydrogen flames and the prevention of flashback.
-
-Past work includes consultancy and co-supervised theses with companies in the rail and aerospace sectors. To discuss a project, please [get in touch]({{< relref "contact" >}}).

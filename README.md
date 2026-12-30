@@ -6,7 +6,7 @@ Personal academic website, built with [Hugo](https://gohugo.io) and deployed to 
 
 | Path | Content |
 | --- | --- |
-| `content/` | Page text in Markdown (home, research, contact, and the intros of the other pages) |
+| `content/` | Page text in Markdown (home, research, consultancy, contact, and the intros of the other pages) |
 | `data/publications.yaml` | Publication list, the single source for the website and the CV |
 | `data/group.yaml` | PhD candidates and alumni, MSc and BSc alumni |
 | `data/teaching.yaml` | Courses, invited lectures and schools |

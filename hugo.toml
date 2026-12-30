@@ -34,9 +34,13 @@ disableKinds = ["taxonomy", "term", "RSS"]
     pageRef = "/teaching"
     weight = 5
   [[menus.main]]
+    name = "Consultancy"
+    pageRef = "/consultancy"
+    weight = 6
+  [[menus.main]]
     name = "Contact"
     pageRef = "/contact"
-    weight = 6
+    weight = 7
 
 [markup.goldmark.renderer]
   unsafe = true
