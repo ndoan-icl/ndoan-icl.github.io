@@ -20,7 +20,7 @@ We develop physics-informed and physics-constrained neural networks, echo state 
 
 {{< theme-pubs "sciml" 3 >}}
 
-## Clean combustion
+## Sustainable Reacting Flows
 
 Combustion will remain part of the energy mix for decades, so emissions and instabilities must be reduced. We investigate moderate or intense low-oxygen dilution (MILD) combustion and lean hydrogen flames with direct numerical simulation and large-eddy simulation. We characterize the mechanisms that sustain these flames, such as autoignition and flame propagation, and develop models for industrial combustors, including machine-learning-based closures and the prevention of flashback.
 

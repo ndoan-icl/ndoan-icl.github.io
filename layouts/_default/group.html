@@ -11,7 +11,7 @@
 <h2>PhD alumni</h2>
 <ul class="people">
   {{ range $g.phd_alumni }}
-  <li><strong>{{ .name }}</strong> <span class="muted">({{ .years }}, {{ .place }}; with {{ .with }})</span><br>{{ .topic }}</li>
+  <li><strong>{{ .name }}</strong> <span class="muted">({{ .years }}, {{ .place }}; with {{ .with }})</span><br>{{ if .thesis }}Thesis: {{ if .thesis_url }}<a href="{{ .thesis_url }}">{{ .thesis }}</a>{{ else }}{{ .thesis }}{{ end }}{{ else }}{{ .topic }}{{ end }}</li>
   {{ end }}
 </ul>
 <details>

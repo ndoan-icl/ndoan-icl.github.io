@@ -1,4 +1,5 @@
 # Group members. Move people from "phd" to "phd_alumni" when they graduate.
+# For alumni, "thesis" and "thesis_url" show the linked thesis title in place of "topic".
 phd:
   - name: "Matthias Claeys"
     start: "11/2026"
@@ -37,18 +38,20 @@ phd:
     place: "Delft University of Technology, AIFluids Lab"
     with: "Prof. F. Avallone and Dr D. Ragni"
     topic: "AI design methods for the passive control of turbulent trailing-edge noise"
-  - name: "Babak Mohammadikalakoo"
-    start: "09/2021"
-    place: "Delft University of Technology, AIFluids Lab"
-    with: "Prof. M. Kotsonis"
-    topic: "AI-based active control of boundary-layer transition"
 
 phd_alumni:
+  - name: "Babak Mohammadikalakoo"
+    years: "09/2021–12/2026"
+    place: "Delft University of Technology, AIFluids Lab"
+    with: "Prof. M. Kotsonis"
+    thesis: "Deep Reinforcement Learning-Based Control of Tollmien–Schlichting Waves: A Practical Real-Time Approach Toward Transition Delay"
+    thesis_url: "https://doi.org/10.4233/uuid:4782dfb4-bc00-45d2-8d20-077a01b023da"
   - name: "Nilam Tathawadekar"
     years: "2019–2024"
     place: "GE Aviation / Technical University of Munich (MAGISTER project)"
     with: "Dr M. Lynass, Prof. N. Thuerey and Dr C. Silva"
-    topic: "Deep learning methods for reacting flow modelling and prediction"
+    thesis: "Modelling Flame Dynamics with Deep Learning Methods"
+    thesis_url: "https://nbn-resolving.org/urn:nbn:de:bvb:91-diss-20240814-1728449-1-0"
   - name: "Sam Collingbourne"
     years: "2018–2019"
     place: "University of Cambridge, DPMMS"
