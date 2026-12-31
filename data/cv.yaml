@@ -1,15 +1,15 @@
-# Short CV shown on the home page.
+# Short CV shown on the home page. Use "url" to link a whole role, or Markdown links inside "role" to link parts of it.
 positions:
   - {years: "2026–", role: "Associate Professor in Aerospace Engineering", place: "Department of Aeronautics, Imperial College London", url: "https://profiles.imperial.ac.uk/n.doan"}
-  - {years: "2021–2025", role: "Assistant Professor in AI for Fluid Mechanics; co-director of the AIFluids Lab", place: "Faculty of Aerospace Engineering, Delft University of Technology", url: "https://www.tudelft.nl/en/ai/aifluids"}
+  - {years: "2021–2025", role: "[Assistant Professor in AI for Fluid Mechanics](https://www.tudelft.nl/staff/n.a.k.doan/); [co-director of the AIFluids Lab](https://www.tudelft.nl/en/ai/aifluids)", place: "Faculty of Aerospace Engineering, Delft University of Technology"}
   - {years: "2018–2021", role: "TUM-IAS Postdoctoral Fellow", place: "Institute for Advanced Study, Technical University of Munich"}
 education:
   - {years: "2014–2018", role: "PhD in Engineering (Qualcomm European Scholar, Honorary Cambridge Trust Scholar)", place: "University of Cambridge"}
   - {years: "2011–2014", role: "Diplôme d'ingénieur (MSc) in Aerospace Engineering; MRes", place: "ISAE-SUPAERO and Université Toulouse III"}
   - {years: "2008–2014", role: "BSc in Electromechanical Engineering; MSc in Aeronautical Engineering (summa cum laude)", place: "Université Libre de Bruxelles"}
 roles:
-  - {years: "2025–2030", role: "ERC Starting Grant CONTEXT: Control of extreme events in turbulent flows with scientific machine learning"}
-  - {years: "2026–", role: "Executive Editor, Data-Centric Engineering (Cambridge University Press)"}
+  - {years: "2025–2030", role: "ERC Starting Grant CONTEXT: Control of extreme events in turbulent flows with scientific machine learning", url: "https://cordis.europa.eu/project/id/101161294"}
+  - {years: "2026–", role: "Executive Editor, [Data-Centric Engineering](https://www.cambridge.org/core/journals/data-centric-engineering) (Cambridge University Press)"}
   - {years: "2021–", role: "Management Committee member and working group leader, CYPHER COST Action", url: "https://cypher.ulb.be/"}
 talks:
   - {year: "2027", event: "ERCOFTAC SIG33, Nicosia", kind: "Keynote"}
